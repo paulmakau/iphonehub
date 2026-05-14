@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>iPhones - iPhone Hub KE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>iPhone Hub KE</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="iphones.html">iPhones</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div style="margin-top:10px; font-size:18px;">
+        🛒 Cart: <span id="cartCount">0</span>
+    </div>
+
+    <input type="text" id="search" placeholder="Search iPhone..." onkeyup="searchPhone()" style="padding:10px; width:80%; margin-top:10px;">
+</header>
+
+<div class="container">
+
+    <!-- iPhone 7 -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-7-1.jpg">
+        <h3>iPhone 7</h3>
+        <p>256GB</p>
+        <p>Ksh 10,000</p>
+        <button onclick="addToCart('iPhone 7', 10000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 8 Plus -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-8-plus-1.jpg">
+        <h3>iPhone 8 Plus</h3>
+        <p>256GB</p>
+        <p>Ksh 16,000</p>
+        <button onclick="addToCart('iPhone 8 Plus', 16000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 11 -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-11-1.jpg">
+        <h3>iPhone 11</h3>
+        <p>256GB</p>
+        <p>Ksh 30,000</p>
+        <button onclick="addToCart('iPhone 11', 30000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 11 Pro -->
+    <div class="phone">
+        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800">
+        <h3>iPhone 11 Pro</h3>
+        <p>256GB</p>
+        <p>Ksh 36,000</p>
+        <button onclick="addToCart('iPhone 11 Pro', 36000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 11 Pro Max -->
+    <div class="phone">
+        <img src="https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=800">
+        <h3>iPhone 11 Pro Max</h3>
+        <p>256GB</p>
+        <p>Ksh 40,000</p>
+        <button onclick="addToCart('iPhone 11 Pro Max', 40000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 12 -->
+    <div class="phone">
+   <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=800">
+        <h3>iPhone 12</h3>
+         <p>128GB</p>
+        <p>Ksh 32,000</p>
+        <button onclick="addToCart('iPhone 12', 32000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 12 Pro -->
+    <div class="phone">
+<img src="https://images.unsplash.com/photo-1632661674596-df8be070a5c5?w=800">
+        <h3>iPhone 12 Pro</h3>
+         <p>256GB</p>
+        <p>Ksh 40,000</p>
+        <button onclick="addToCart('iPhone 12 Pro', 40000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 12 Pro Max -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-12-pro-max-1.jpg">
+        <h3>iPhone 12 Pro Max</h3>
+         <p>256GB</p>
+        <p>Ksh 45,000</p>
+        <button onclick="addToCart('iPhone 12 Pro Max', 45000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 13 -->
+    <div class="phone">
+  <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-14-1.jpg">
+        <h3>iPhone 13</h3>
+        <p>256GB</p>
+        <p>Ksh 45,000</p>
+        <button onclick="addToCart('iPhone 13', 45000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 13 Pro -->
+    <div class="phone">
+<img src="https://images.unsplash.com/photo-1632661674596-df8be070a5c5?w=800">
+        <h3>iPhone 13 Pro</h3>
+        <p>256GB</p>
+        <p>Ksh 54,000</p>
+        <button onclick="addToCart('iPhone 13 Pro', 54000)">Add to Cart</button>
+    </div>
+    <!-- iPhone 13 Pro max -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-13-pro-max-1.jpg">
+        <h3>iPhone 13 Pro max</h3>
+        <p>256GB</p>
+        <p>Ksh 58,000</p>
+        <button onclick="addToCart('iPhone 13 Pro', 58,000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 14 -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-14-1.jpg">
+        <h3>iPhone 14</h3>
+        <p>256GB</p>
+        <p>Ksh 60,000</p>
+        <button onclick="addToCart('iPhone 14', 60000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 14 Pro -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-14-pro-1.jpg">
+        <h3>iPhone 14 Pro</h3>
+         <p>256GB</p>
+        <p>Ksh 70,000</p>
+        <button onclick="addToCart('iPhone 14 Pro', 70000)">Add to Cart</button>
+    </div>
+
+    <!-- iPhone 14 Pro Max -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-14-pro-max-1.jpg">
+        <h3>iPhone 14 Pro Max</h3>
+        <p>256GB</p>
+        <p>Ksh 80,000</p>
+        <button onclick="addToCart('iPhone 14 Pro Max', 80000)">Add to Cart</button>
+    </div>
+    <!-- iPhone 15 -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-1.jpg">
+        <h3>iPhone 15</h3>
+        <p>256GB</p>
+        <p>Ksh 78,000</p>
+        <button onclick="addToCart('iPhone 15', 78000)">Add to Cart</button>
+    </div>
+    <!-- iPhone 15 pro -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-pro-1.jpg">
+        <h3>iPhone 15 Pro </h3>
+        <p>256GB</p>
+        <p>Ksh 88,000</p>
+        <button onclick="addToCart('iPhone 14 Pro Max', 88000)">Add to Cart</button>
+    </div>
+    <!-- iPhone 15 Pro Max -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-pro-max-1.jpg">
+        <h3>iPhone 15 Pro Max</h3>
+        <p>256GB</p>
+        <p>Ksh 95,000</p>
+        <button onclick="addToCart('iPhone 15 Pro Max', 95000)">Add to Cart</button>
+    </div>
+    <!-- iPhone 16  -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-1.jpg">
+        <h3>iPhone 16</h3>
+        <p>256GB</p>
+        <p>Ksh 97,000</p>
+        <button onclick="addToCart('iPhone 16', 97000)">Add to Cart</button>
+    </div>
+    <!-- iPhone 16 Pro  -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-pro-1.jpg">
+        <h3>iPhone 16 Pro </h3>
+        <p>256GB</p>
+        <p>Ksh 105,000</p>
+        <button onclick="addToCart('iPhone 16 Pro ', 105000)">Add to Cart</button>
+    </div>
+    <!-- iPhone 16 Pro Max -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-16-pro-max-1.jpg">
+        <h3>iPhone 16 Pro Max</h3>
+        <p>256GB</p>
+        <p>Ksh 150,000</p>
+        <button onclick="addToCart('iPhone 16 Pro Max', 150000)">Add to Cart</button>
+    </div>
+    <!-- iPhone 17-->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-17-1.jpg">
+        <h3>iPhone 17</h3>
+        <p>256GB</p>
+        <p>Ksh 185,000</p>
+        <button onclick="addToCart('iPhone 17', 185000)">Add to Cart</button>
+    </div>
+    <!-- iPhone 17 air -->
+    <div class="phone">
+<img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=800">
+        <h3>iPhone 17 air</h3>
+        <p>256GB</p>
+        <p>Ksh 198,000</p>
+        <button onclick="addToCart('iPhone 17 air', 198000)">Add to Cart</button>
+    </div>
+    <!-- iPhone 17 Pro Max -->
+    <div class="phone">
+        <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-17-pro-max-1.jpg">
+        <h3>iPhone 17 Pro Max</h3>
+        <p>Ksh 210,000</p>
+        <button onclick="addToCart('iPhone 17 Pro Max', 210000)">Add to Cart</button>
+    </div>
+
+</div>
+
+<!-- CART + SEARCH + WHATSAPP -->
+<script>
+let cart = [];
+
+function addToCart(name, price) {
+    cart.push({name, price});
+    updateCart();
+    alert(name + " added to cart");
+}
+
+function updateCart() {
+    document.getElementById("cartCount").innerText = cart.length;
+}
+
+function searchPhone() {
+    let input = document.getElementById("search").value.toLowerCase();
+    let phones = document.getElementsByClassName("phone");
+
+    for (let i = 0; i < phones.length; i++) {
+        let text = phones[i].innerText.toLowerCase();
+        phones[i].style.display = text.includes(input) ? "block" : "none";
+    }
+}
+
+function checkoutWhatsApp() {
+    if (cart.length === 0) {
+        alert("Cart is empty!");
+        return;
+    }
+
+    let message = "Hello, I want to order:%0A%0A";
+    let total = 0;
+
+    cart.forEach(item => {
+        message += "- " + item.name + " Ksh " + item.price + "%0A";
+        total += item.price;
+    });
+
+    message += "%0ATotal: Ksh " + total;
+
+    let phone = "254794993397";
+
+    let url = "https://wa.me/" + phone + "?text=" + message;
+
+    window.open(url, "_blank");
+}
+</script>
+
+<!-- CHECKOUT BUTTON -->
+<div style="text-align:center; margin:20px;">
+    <button onclick="checkoutWhatsApp()" style="padding:15px; background:green; color:white; font-size:18px;">
+        Checkout on WhatsApp
+    </button>
+</div>
+
+</body>
+</html>
