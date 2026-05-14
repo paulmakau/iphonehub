@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone Hub KE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>iPhone Hub KE</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="iphones.html">iPhones</a>
+            <a href="order.html">Order</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Welcome to iPhone Hub KE</h2>
+        <p>Best iPhones from iPhone 7 to iPhone 17 Pro Max at affordable prices.</p>
+<p>Best Iphone Plug </p>
+
+        <div class="slideshow">
+            <img id="slide" src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-7-1.jpg">
+        </div>
+    </div>
+
+    <script>
+        let images = [
+            "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-7-1.jpg",
+            "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-11-1.jpg",
+            "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-13-01.jpg",
+            "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-pro-max-1.jpg",
+            "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-17-pro-max-1.jpg"
+        ];
+
+        let index = 0;
+
+        function changeImage() {
+            document.getElementById("slide").src = images[index];
+            index++;
+
+            if (index >= images.length) {
+                index = 0;
+            }
+        }
+
+        setInterval(changeImage, 2000);
+    </script>
+
+</body>
+</html>

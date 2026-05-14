@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: white;
+}
+
+/* HEADER */
+header {
+    background: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* CONTAINER */
+.container {
+    padding: 20px;
+    text-align: center;
+}
+
+/* PHONE BOX */
+.phone {
+    display: inline-block;
+    width: 200px;
+    margin: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    vertical-align: top;
+}
+
+/* IMAGE */
+.phone img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+/* BUTTON */
+button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 8px;
+    width: 100%;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+button:hover {
+    background: #333;
+}
+
+/* SEARCH */
+#search {
+    padding: 10px;
+    width: 60%;
+    margin-top: 10px;
+}
